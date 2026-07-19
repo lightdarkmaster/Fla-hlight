@@ -112,7 +112,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
             borderRadius: BorderRadius.circular(30),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(.45),
+                color: Colors.black.withValues(alpha: .45),
                 blurRadius: 40,
                 offset: const Offset(0, 20),
               ),
@@ -139,7 +139,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                   height: 72,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.green.withOpacity(.12),
+                    color: Colors.green.withValues(alpha: .12),
                   ),
                   child: const Icon(
                     Icons.workspace_premium_rounded,
@@ -172,7 +172,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                 Container(
                   padding: const EdgeInsets.all(18),
                   decoration: BoxDecoration(
-                    color: Colors.white.withOpacity(.04),
+                    color: Colors.white.withValues(alpha: .04),
                     borderRadius: BorderRadius.circular(18),
                   ),
                   child: Row(
@@ -290,7 +290,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.black.withOpacity(.55),
+                      color: Colors.black.withValues(alpha: .55),
                       blurRadius: 40,
                       offset: const Offset(15, 25),
                     ),
@@ -311,7 +311,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                       child: Container(
                         width: 3,
                         decoration: BoxDecoration(
-                          color: Colors.white.withOpacity(.12),
+                          color: Colors.white.withValues(alpha: .12),
                           borderRadius: BorderRadius.circular(50),
                         ),
                       ),
@@ -325,7 +325,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                       child: Container(
                         width: 2,
                         decoration: BoxDecoration(
-                          color: Colors.black.withOpacity(.45),
+                          color: Colors.black.withValues(alpha: .45),
                           borderRadius: BorderRadius.circular(50),
                         ),
                       ),
@@ -353,7 +353,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                             boxShadow: [
                               if (_lightLit)
                                 BoxShadow(
-                                  color: Colors.yellow.withOpacity(.6),
+                                  color: Colors.yellow.withValues(alpha: .6),
                                   blurRadius: 35,
                                   spreadRadius: 6,
                                 ),
@@ -407,7 +407,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                               ),
                               boxShadow: [
                                 BoxShadow(
-                                  color: Colors.black.withOpacity(.6),
+                                  color: Colors.black.withValues(alpha: .6),
                                   offset: const Offset(6, 8),
                                   blurRadius: 12,
                                 ),
@@ -418,7 +418,9 @@ class _FlashlightPageState extends State<FlashlightPage> {
                                 ),
                                 if (_isFlashOn)
                                   BoxShadow(
-                                    color: Colors.greenAccent.withOpacity(.5),
+                                    color: Colors.greenAccent.withValues(
+                                      alpha: .5,
+                                    ),
                                     blurRadius: 25,
                                   ),
                               ],
@@ -450,7 +452,7 @@ class _FlashlightPageState extends State<FlashlightPage> {
                           boxShadow: [
                             if (_isFlashOn)
                               BoxShadow(
-                                color: Colors.greenAccent.withOpacity(.8),
+                                color: Colors.greenAccent.withValues(alpha: .8),
                                 blurRadius: 18,
                                 spreadRadius: 2,
                               ),
@@ -586,7 +588,7 @@ class _SlideToInfoState extends State<_SlideToInfo> {
             height: _height,
             padding: const EdgeInsets.all(_padding),
             decoration: BoxDecoration(
-              color: Colors.white.withOpacity(.05),
+              color: Colors.white.withValues(alpha: .05),
               borderRadius: BorderRadius.circular(30),
               border: Border.all(color: Colors.white10),
             ),
@@ -639,7 +641,7 @@ class _SlideToInfoState extends State<_SlideToInfo> {
                       border: Border.all(color: Colors.white24, width: 1),
                       boxShadow: [
                         BoxShadow(
-                          color: Colors.greenAccent.withOpacity(.45),
+                          color: Colors.greenAccent.withValues(alpha: .5),
                           blurRadius: 14,
                         ),
                       ],
@@ -704,7 +706,7 @@ class _ModeToggle extends StatelessWidget {
           height: height,
           padding: const EdgeInsets.all(4),
           decoration: BoxDecoration(
-            color: Colors.white.withOpacity(.05),
+            color: Colors.white.withValues(alpha: .05),
             borderRadius: BorderRadius.circular(30),
             border: Border.all(color: Colors.white10),
           ),
@@ -812,7 +814,7 @@ class AppInfoPage extends StatelessWidget {
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.greenAccent.withOpacity(.4),
+                      color: Colors.greenAccent.withValues(alpha: .4),
                       blurRadius: 30,
                       spreadRadius: 2,
                     ),
@@ -936,7 +938,7 @@ class _FeatureRow extends StatelessWidget {
           height: 40,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: Colors.greenAccent.withOpacity(.12),
+            color: Colors.greenAccent.withValues(alpha: .12),
           ),
           child: Icon(icon, color: Colors.greenAccent, size: 20),
         ),
@@ -973,7 +975,7 @@ class _FeatureDivider extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 14),
-      child: Divider(color: Colors.white.withOpacity(.08), height: 1),
+      child: Divider(color: Colors.white.withValues(alpha: .08), height: 1),
     );
   }
 }
